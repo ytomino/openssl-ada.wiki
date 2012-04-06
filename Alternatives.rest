@@ -1,0 +1,4 @@
+`A-openssl`_:
+ It uses GNAT's ``-fdump-ada-spec``.
+
+.. _`A-openssl`: https://github.com/persan/A-openssl
