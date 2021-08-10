@@ -1,3 +1,7 @@
 Welcome to the openssl-ada wiki!
 
+* Downloads
+
+  - [[Pre-translated headers|Pre-translated-headers]]
+
 * [[Alternatives]]
