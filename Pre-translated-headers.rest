@@ -1,0 +1,8 @@
+.. contents::
+
+Downloads pre-translated headers
+--------------------------------
+
+- GNU/Linux (Debian)
+  
+  - `x86_64-pc-linux-gnu <https://gist.github.com/ytomino/3324aae9f1a7ed8632bdc883200a630f>`_
